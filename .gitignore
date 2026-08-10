@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environments & Environment files
+.env
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# OS-specific temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
