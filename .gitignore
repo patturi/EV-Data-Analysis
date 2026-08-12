@@ -24,3 +24,7 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+*.zip
+scratch/
+streamlit_app_updated_temp/
